@@ -350,7 +350,6 @@
             <h3 ${E(p + ".title")}>${fmt(g.title)}</h3>
             ${meta.length ? `<p class="gl-meta">${meta.map(([k, v]) => `<span ${E(`${p}.${k}`)}>${fmt(v)}</span>`).join("")}</p>` : ""}
             ${stats.length ? `<dl class="gl-stats">${stats.map(([s, k]) => `<div><dt ${E(`${p}.stats.${k}.label`)}>${fmt(s.label)}</dt><dd ${E(`${p}.stats.${k}.value`)}>${fmt(s.value)}</dd></div>`).join("")}</dl>` : ""}
-            ${ed || filled(g.insight) ? `<div class="gl-note"><span class="gl-note-l">인사이트</span><p ${E(p + ".insight")}>${fmt(g.insight)}</p></div>` : ""}
             ${ed || (g.tags || []).length ? `<div class="tags">${tags(`${p}.tags`)}</div>` : ""}
           </div>
         </article>`;
