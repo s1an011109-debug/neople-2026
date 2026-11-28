@@ -809,28 +809,6 @@ window.PORTFOLIO = {
         "type": "image",
         "src": "assets/mvufjwbqzoh-restmb-allidxmake.jpg"
       }
-    },
-    {
-      "title": "Final Fantasy XIV",
-      "genre": "MMORPG",
-      "platform": "PC",
-      "period": "2021 ~ 2022",
-      "stats": [
-        {
-          "label": "기록",
-          "value": ""
-        },
-        {
-          "label": "기록",
-          "value": ""
-        }
-      ],
-      "insight": "",
-      "tags": [],
-      "media": {
-        "type": "image",
-        "src": "assets/mvufkkoptps-capsule-616x353.jpg"
-      }
     }
   ],
   "resume": [
@@ -958,15 +936,6 @@ window.PORTFOLIO = {
           "src": "assets/mvuj90bgurr-5l-txs-sgazeyq6bjn-tt39e4qat2j.webp"
         },
         "caption": "서브컬쳐 버튜버 활동 3개월 \n#100일내 팔로워 1,000명 달성 #평균 동시 시청자 50명",
-        "wide": false
-      },
-      {
-        "type": "img",
-        "media": {
-          "type": "image",
-          "src": "assets/mvukj618opc-c61e8efd-1d97-4404-ad59-457bec.webp"
-        },
-        "caption": "피규어 및 굿즈 10종 이상 보유",
         "wide": false
       }
     ],
