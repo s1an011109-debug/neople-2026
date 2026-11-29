@@ -318,7 +318,7 @@ window.PORTFOLIO = {
         "팀장",
         "펀딩 성공"
       ],
-      "oneLine": "콘셉트와 규칙을 기획한 보드게임으로 **516명의 후원과 1,309만 원을 모았습니다.**",
+      "oneLine": "콘셉트와 규칙을 기획한 보드게임으로 **516명의 후원과 약 1,310만 원을 모았습니다.**",
       "media": {
         "type": "image",
         "src": "assets/mwagvs8p7f0-2026-11-10-180738.png"
@@ -463,7 +463,7 @@ window.PORTFOLIO = {
       "slidePeriod": "2022.05 — 2022.12",
       "slideRole": "팀장",
       "slideTitle": "플레이어님, 어느 성좌가 좋아?",
-      "slideLine": "콘셉트와 규칙을 기획한 보드게임으로 **516명의 후원과 1,309만 원을 모았습니다.**",
+      "slideLine": "콘셉트와 규칙을 기획한 보드게임으로 **516명의 후원과 약 1,310만 원을 모았습니다.**",
       "factLabels": {
         "role": "역할",
         "period": "기간",
@@ -807,6 +807,27 @@ window.PORTFOLIO = {
   ],
   "gameLogs": [
     {
+      "title": "던전앤파이터",
+      "genre": "2D 액션 RPG",
+      "platform": "PC",
+      "period": "2022",
+      "stats": [
+        {
+          "label": "최대 레벨",
+          "value": "115"
+        },
+        {
+          "label": "레이드",
+          "value": "이스핀즈 공략 성공"
+        }
+      ],
+      "tags": [],
+      "media": {
+        "type": "image",
+        "src": "assets/mx15rfr51m0-wucxe-sxv0jj-ru1fr35b39qm5nnzk.webp"
+      }
+    },
+    {
       "title": "승리의 여신: 니케",
       "genre": "서브컬처 RPG",
       "platform": "모바일/PC",
@@ -902,27 +923,6 @@ window.PORTFOLIO = {
         "type": "image",
         "src": "assets/mvufjwbqzoh-restmb-allidxmake.jpg"
       }
-    },
-    {
-      "title": "새 게임",
-      "genre": "MMORPG",
-      "platform": "PC",
-      "period": "2022",
-      "stats": [
-        {
-          "label": "최대 레벨",
-          "value": "115"
-        },
-        {
-          "label": "레이드",
-          "value": "이스핀즈 공략 성공"
-        }
-      ],
-      "tags": [],
-      "media": {
-        "type": "image",
-        "src": "assets/mx15rfr51m0-wucxe-sxv0jj-ru1fr35b39qm5nnzk.webp"
-      }
     }
   ],
   "resume": [
@@ -948,7 +948,7 @@ window.PORTFOLIO = {
         {
           "period": "2022",
           "title": "보드게임 「플레이어님, 어느 성좌가 좋아?」 크라우드펀딩 성공",
-          "desc": "후원자 516명, 1,300만원 달성,\n보드게임 페스타 전시",
+          "desc": "후원자 516명, 약 1,310만 원(13,098,000원) 달성,\n보드게임 페스타 전시",
           "badge": "팀장"
         },
         {
