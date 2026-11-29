@@ -763,46 +763,6 @@ window.PORTFOLIO = {
         }
       ],
       "tasksTitle": "담당 업무"
-    },
-    {
-      "id": "etc",
-      "featured": false,
-      "title": "기타 프로젝트",
-      "genre": "산학 / 공모 / VR",
-      "role": "⟪역할⟫",
-      "period": "2022",
-      "team": "KT, 넥슨 등",
-      "status": "산학 협력 및 기타 프로젝트",
-      "tags": [
-        "산학",
-        "넥슨 MOD",
-        "VR"
-      ],
-      "oneLine": "KT 산학 프로젝트, 넥슨 MOD 게임 개발\n그리고 알발 페스타 2등을 받은 VR 프로젝트입니다.",
-      "media": {
-        "type": "image",
-        "src": "assets/mvuerwcvizz-2026-10-30-122411.png"
-      },
-      "tasks": [
-        "2022 KT 산학 프로젝트 참여",
-        "2022 넥슨 MOD 게임 개발 프로젝트 참여",
-        "VR 프로젝트로 제3회 알발 페스타 2등"
-      ],
-      "links": [],
-      "steps": [
-        {
-          "label": "수상",
-          "text": "제3회 알발 페스타 2등 (VR)"
-        }
-      ],
-      "cardMedia": {
-        "type": "image",
-        "src": "assets/mvuerwcvizz-2026-10-30-122411.png"
-      },
-      "slidePeriod": "2022",
-      "slideRole": "⟪역할⟫",
-      "slideTitle": "기타 프로젝트",
-      "slideLine": "KT 산학 프로젝트, 넥슨 MOD 게임 개발"
     }
   ],
   "gameLogs": [
