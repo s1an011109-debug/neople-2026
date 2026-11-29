@@ -902,6 +902,27 @@ window.PORTFOLIO = {
         "type": "image",
         "src": "assets/mvufjwbqzoh-restmb-allidxmake.jpg"
       }
+    },
+    {
+      "title": "새 게임",
+      "genre": "MMORPG",
+      "platform": "PC",
+      "period": "2022",
+      "stats": [
+        {
+          "label": "최대 레벨",
+          "value": "115"
+        },
+        {
+          "label": "레이드",
+          "value": "이스핀즈 공략 성공"
+        }
+      ],
+      "tags": [],
+      "media": {
+        "type": "image",
+        "src": "assets/mx15rfr51m0-wucxe-sxv0jj-ru1fr35b39qm5nnzk.webp"
+      }
     }
   ],
   "resume": [
