@@ -295,7 +295,7 @@
     } catch (e) { console.error("[첫 화면 슬라이드] 그리기 실패", e); }
     try {
       /* 포트폴리오 파일 (우측 아래 떠 있는 버튼) */
-      $("#dockTray").innerHTML = fileKinds.map(([k, name]) => {
+      if ($("#dockTray")) $("#dockTray").innerHTML = fileKinds.map(([k, name]) => {
         const f = D.files[k];
         return `<a class="tray-item is-${k}" href="${esc(f.url)}" target="_blank" rel="noopener">
           <span class="tray-ico">${fmt(f.pages)}p</span>
@@ -789,16 +789,18 @@
   addEventListener("hashchange", openFromHash);
 
   /* ---------- 떠다니는 파일 버튼 ---------- */
+  /* (포트폴리오 열기 버튼은 삭제됨 — 버튼이 없으면 아무것도 하지 않음) */
   const dock = $("#dock"), dockBtn = $(".dock-btn");
-  const setDock = (open) => { dock.classList.toggle("open", open); dockBtn.setAttribute("aria-expanded", open); };
-  dockBtn.addEventListener("click", (e) => { e.stopPropagation(); setDock(!dock.classList.contains("open")); });
-  document.addEventListener("click", (e) => { if (!dock.contains(e.target)) setDock(false); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") setDock(false); });
+  const setDock = (open) => { if (!dock) return; dock.classList.toggle("open", open); dockBtn.setAttribute("aria-expanded", open); };
+  if (dock) {
+    dockBtn.addEventListener("click", (e) => { e.stopPropagation(); setDock(!dock.classList.contains("open")); });
+    document.addEventListener("click", (e) => { if (!dock.contains(e.target)) setDock(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") setDock(false); });
+  }
 
   function onScroll() {
     const past = window.scrollY > window.innerHeight * 0.6;
-    dock.classList.toggle("on", past && !PF.editing);
-    if (!dock.classList.contains("on")) setDock(false);
+    if (dock) { dock.classList.toggle("on", past && !PF.editing); if (!dock.classList.contains("on")) setDock(false); }
     $(".top").classList.toggle("scrolled", window.scrollY > 10);
     // 월페이퍼: 스크롤하면 살짝 느리게 따라옴
     const art = $("#heroArt");
